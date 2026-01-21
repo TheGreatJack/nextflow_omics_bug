@@ -1,0 +1,6 @@
+work/
+results/
+nextflow.log*
+.nextflow/
+.trace*
+*.tmp

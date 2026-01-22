@@ -1,6 +1,6 @@
 work/
-results/
-nextflow.log*
+results*/
+.nextflow.log*
 .nextflow/
 .trace*
 *.tmp
